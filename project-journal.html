@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Title</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink:    #0D1117;
+      --paper:  #E8E4DC;
+      --amber:  #C9A84C;
+      --muted:  #7A8899;
+      --border: rgba(232,228,220,0.08);
+    }
+
+    body {
+      background: var(--ink);
+      color: var(--paper);
+      font-family: 'Inter', sans-serif;
+      font-weight: 300;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      padding: 2.5rem 10vw;
+      border-bottom: 1px solid var(--border);
+    }
+
+    header a {
+      font-size: .78rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--amber);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      transition: gap .2s;
+    }
+    header a:hover { gap: .7rem; }
+    header a::before { content: '←'; }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 5rem 10vw 8rem;
+    }
+
+    .tag {
+      font-size: .7rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--amber);
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 400;
+      line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+
+    .divider {
+      width: 3rem;
+      height: 2px;
+      background: var(--amber);
+      margin: 1.5rem 0 2.5rem;
+    }
+
+    p {
+      font-size: .95rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+
+    h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.4rem;
+      font-weight: 400;
+      color: var(--paper);
+      margin: 3rem 0 1rem;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 1.5rem;
+    }
+    ul li {
+      font-size: .9rem;
+      color: var(--muted);
+      padding: .4rem 0 .4rem 1.4rem;
+      position: relative;
+      border-bottom: 1px solid var(--border);
+    }
+    ul li::before {
+      content: '–';
+      position: absolute;
+      left: 0;
+      color: var(--amber);
+    }
+
+    code {
+      font-family: 'Courier New', monospace;
+      font-size: .85em;
+      background: rgba(201,168,76,0.1);
+      color: var(--amber);
+      padding: .1em .4em;
+      border-radius: 2px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 3rem 10vw;
+      font-size: .78rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="index.html">Back to portfolio</a>
+  </header>
+
+  <main>
+    <div class="tag">Data Engineering · D3.js · DuckDB</div>
+    <h1>Public Transit Reliability Dashboard</h1>
+    <div class="divider"></div>
+
+    <p>
+      A brief overview of what this project is, the problem it addresses, and why
+      it matters. Keep it to 2–3 sentences — clear context before technical detail.
+    </p>
+
+    <h2>The problem</h2>
+    <p>
+      Describe the real-world situation that motivated the project. What was broken,
+      missing, or worth exploring? Ground it in something concrete.
+    </p>
+
+    <h2>How it works</h2>
+    <p>
+      Walk through the key architectural decisions — not just what you built, but
+      why you made the tradeoffs you did.
+    </p>
+    <ul>
+      <li>GTFS static and real-time feeds ingested via Python, loaded into <code>DuckDB</code></li>
+      <li>Transformation layer built with <code>dbt</code> — documented models, tested assertions</li>
+      <li>D3.js front-end renders delay distributions and route-level heatmaps</li>
+    </ul>
+
+    <h2>What I learned</h2>
+    <p>
+      Honest reflection on what worked, what didn't, and what you'd do differently.
+      This section differentiates a portfolio that shows thinking from one that just
+      shows output.
+    </p>
+  </main>
+
+  <footer>
+    Your Name — <a href="index.html" style="color:var(--amber);text-decoration:none;">Portfolio</a>
+  </footer>
+
+</body>
+</html>
